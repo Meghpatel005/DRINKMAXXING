@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&family=Playfair+Display:wght@700;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #2c070b 0%, #120305 65%, #070102 100%);
+  color: #fff6dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 14px 18px;
+}
+
+@keyframes miguelBreathe {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.5px); }
+}
+
+@keyframes miguelBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.08); }
+}
+
+@keyframes miguelShakeHands {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  25% { transform: translate(-10px, -18px) rotate(-8deg); }
+  50% { transform: translate(9px, 12px) rotate(8deg); }
+  75% { transform: translate(-8px, -14px) rotate(-6deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+
+/* Slow, suspicious look left & right */
+@keyframes miguelHeadScan {
+  0% { transform: rotate(0deg) translateX(0px); }
+  20% { transform: rotate(-4deg) translateX(-7px); }
+  38% { transform: rotate(-4deg) translateX(-7px); }
+  62% { transform: rotate(4deg) translateX(7px); }
+  80% { transform: rotate(4deg) translateX(7px); }
+  100% { transform: rotate(0deg) translateX(0px); }
+}
+
+@keyframes miguelEyesScan {
+  0% { transform: translateX(0px); }
+  18% { transform: translateX(-8px); }
+  38% { transform: translateX(-8px); }
+  60% { transform: translateX(7px); }
+  80% { transform: translateX(7px); }
+  100% { transform: translateX(0px); }
+}
+
+@keyframes miguelSipHead {
+  0% { transform: rotate(0deg) translateY(0px); }
+  30% { transform: rotate(16deg) translateY(-4px); }
+  78% { transform: rotate(19deg) translateY(-5px); }
+  100% { transform: rotate(2deg) translateY(0px); }
+}
+
+@keyframes miguelSipArm {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  30% { transform: translate(34px, -42px) rotate(22deg); }
+  78% { transform: translate(38px, -45px) rotate(25deg); }
+  100% { transform: translate(12px, -10px) rotate(5deg); }
+}
+
+@keyframes martiniFill {
+  0% { transform: scaleY(0.05); opacity: 0.4; }
+  100% { transform: scaleY(1); opacity: 0.94; }
+}
+
+@keyframes martiniDrain {
+  0% { transform: scaleY(1); opacity: 0.94; }
+  100% { transform: scaleY(0.08); opacity: 0.25; }
+}
+
+@keyframes anvilDrop {
+  0% { transform: translateY(-380px); animation-timing-function: ease-in; }
+  62% { transform: translateY(0px); animation-timing-function: ease-out; }
+  78% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes squashBody {
+  0%, 58% { transform: scaleY(1) scaleX(1); }
+  68% { transform: scaleY(0.3) scaleX(1.38); }
+  84% { transform: scaleY(0.38) scaleX(1.28); }
+  100% { transform: scaleY(0.34) scaleX(1.34); }
+}
+
+@keyframes angelFloat {
+  0% { transform: translateY(45px) scale(0.86); opacity: 0; }
+  22% { opacity: 0.92; }
+  100% { transform: translateY(-195px) scale(1); opacity: 0.88; }
+}
+
+@keyframes fireRoar {
+  0%, 100% { transform: scaleX(0.95) scaleY(0.92); }
+  50% { transform: scaleX(1.12) scaleY(1.08); }
+}
+
+@keyframes vomitPulse {
+  0%, 100% { transform: scaleY(0.92) scaleX(0.98); }
+  50% { transform: scaleY(1.08) scaleX(1.06); }
+}
+
+@keyframes explodeBurst {
+  0% { transform: scale(0.2); opacity: 1; }
+  45% { transform: scale(1.25); opacity: 0.95; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes stageShake {
+  0%, 100% { transform: translate(0, 0); }
+  15% { transform: translate(-8px, 6px); }
+  30% { transform: translate(7px, -6px); }
+  45% { transform: translate(-6px, -4px); }
+  60% { transform: translate(6px, 5px); }
+  75% { transform: translate(-3px, 2px); }
+}
+
+@keyframes rockGuitar {
+  0%, 100% { transform: rotate(-5deg) translateY(0); }
+  50% { transform: rotate(6deg) translateY(-8px); }
+}
+
+@keyframes streamFlow {
+  0% { stroke-dashoffset: 24; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(-30px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(400px) rotate(420deg); opacity: 0; }
+}
+
+@keyframes spinStars {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes electroFlash {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 8px #5ef2ff); }
+  50% { opacity: 0.25; filter: drop-shadow(0 0 18px #ffffff); }
+}
+
+@keyframes balloonHead {
+  0% { transform: scale(1); }
+  65% { transform: scale(1.75) translateY(-35px); }
+  85% { transform: scale(1.62) translateY(-30px); }
+  100% { transform: scale(1.72) translateY(-34px); }
+}
+
+@keyframes acidMelt {
+  0% { transform: scaleY(1) scaleX(1) translateY(0); }
+  100% { transform: scaleY(0.32) scaleX(1.48) translateY(115px); }
+}
+
+@keyframes rocketBlast {
+  0% { transform: translateY(0px) scale(1); }
+  18% { transform: translateY(8px) scale(0.98); }
+  100% { transform: translateY(-440px) scale(0.9); }
+}
+
+@keyframes shrinkPop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.08); }
+  100% { transform: scale(0.24) translateY(155px); }
+}
+
+@keyframes ufoAbduct {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-230px) rotate(22deg) scale(0.55); opacity: 0.15; }
+}
+
+@keyframes ghostJump {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  45% { transform: translateY(-32px) scale(1.06); }
+}
+
+@keyframes piranhaBite {
+  0% { transform: translate(-180px, 95px) rotate(-25deg); }
+  45% { transform: translate(0px, 0px) rotate(4deg); }
+  65% { transform: translate(-10px, 6px) rotate(-6deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+
+@keyframes eyesSpring {
+  0% { transform: translateX(0px); }
+  55% { transform: translateX(-115px); }
+  75% { transform: translateX(-90px); }
+  100% { transform: translateX(-105px); }
+}
+
+@keyframes discoSpin {
+  0% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(180deg) translateY(-14px); }
+  100% { transform: rotate(360deg) translateY(0); }
+}
+
+@keyframes frogHop {
+  0%, 100% { transform: translateY(0px); }
+  30% { transform: translateY(-28px); }
+  55% { transform: translateY(0px); }
+}
+
+.anim-breathe { animation: miguelBreathe 3.2s ease-in-out infinite; }
+.anim-blink { transform-origin: center; animation: miguelBlink 4.6s ease-in-out infinite; }
+.anim-shake-hands { animation: miguelShakeHands 0.2s ease-in-out infinite; }
+.anim-head-scan { transform-origin: 830px 260px; animation: miguelHeadScan 2.5s ease-in-out infinite; }
+.anim-eyes-scan { animation: miguelEyesScan 2.5s ease-in-out infinite; }
+.anim-sip-head { transform-origin: 830px 270px; animation: miguelSipHead 1.25s ease-in-out forwards; }
+.anim-sip-arm { transform-origin: 785px 310px; animation: miguelSipArm 1.25s ease-in-out forwards; }
+.anim-martini-fill { transform-origin: 540px 444px; animation: martiniFill 1.45s ease-out forwards; }
+.anim-martini-drain { transform-origin: 0px 66px; animation: martiniDrain 1.15s ease-in forwards; }
+.anim-anvil { animation: anvilDrop 0.65s forwards; }
+.anim-squash { transform-origin: 830px 450px; animation: squashBody 0.65s forwards; }
+.anim-angel { animation: angelFloat 3.6s ease-out infinite; }
+.anim-fire { transform-origin: 805px 215px; animation: fireRoar 0.16s ease-in-out infinite; }
+.anim-vomit { transform-origin: 808px 215px; animation: vomitPulse 0.22s ease-in-out infinite; }
+.anim-explode { transform-origin: center; animation: explodeBurst 0.85s ease-out forwards; }
+.anim-stage-shake { animation: stageShake 0.45s ease-in-out; }
+.anim-rock { transform-origin: 830px 360px; animation: rockGuitar 0.35s ease-in-out infinite; }
+.anim-spin-stars { transform-origin: center; animation: spinStars 2.5s linear infinite; }
+.anim-stream { stroke-dasharray: 8 4; animation: streamFlow 0.22s linear infinite; }
+.anim-electro { animation: electroFlash 0.14s linear infinite; }
+.anim-balloon { transform-origin: 830px 180px; animation: balloonHead 0.9s ease-out forwards; }
+.anim-melt { transform-origin: 830px 440px; animation: acidMelt 1.3s ease-in forwards; }
+.anim-rocket { transform-origin: 830px 360px; animation: rocketBlast 1.05s ease-in forwards; }
+.anim-shrink { transform-origin: 830px 340px; animation: shrinkPop 0.7s ease-out forwards; }
+.anim-ufo { transform-origin: 830px 260px; animation: ufoAbduct 1.8s ease-in forwards; }
+.anim-ghost-jump { transform-origin: 830px 360px; animation: ghostJump 0.4s ease-out 2; }
+.anim-piranha { animation: piranhaBite 0.7s ease-out forwards; }
+.anim-eyes-spring { animation: eyesSpring 0.55s ease-out forwards; }
+.anim-disco-spin { transform-origin: 830px 310px; animation: discoSpin 0.65s linear infinite; }
+.anim-frog-hop { transform-origin: 830px 380px; animation: frogHop 0.9s ease-in-out infinite; }
