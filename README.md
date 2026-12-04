@@ -2,6 +2,8 @@
 
 A faithful browser recreation of the classic Flash bar-mixing game **Bartender: The Right Mix**, rebuilt with React, TypeScript, SVG character animations, synthesized Web Audio effects, and an OpenRouter AI roast engine that remembers every drink you've ever served Miguel.
 
+play and enjoy : https://drinkmaxxing.vercel.app/
+
 ## Features
 
 - **21 Classic Bar Bottles + Ice & Lemon**: Full top and bottom shelves matching the classic bar layout (Vodka, Whiskey, Tequila, Gin, Cognac, Absinthe, Sambuca, Kahlúa, Champagne, Triple Sec, Cointreau, Crème de Menthe, Crème de Cacao, Calvados, Vermouth, Dark Rum, Orange/Cranberry/Lime/Passionfruit juices, and Tonic siphon).
